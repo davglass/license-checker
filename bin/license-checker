@@ -23,6 +23,7 @@ if (args.help) {
         '   --unknown report guessed licenses as unknown licenses.',
         '   --start [path of the initial json to look for]',
         '   --onlyunknown only list packages with unknown or guessed licenses.',
+        '   --markdown output in markdown format.',
         '   --json output in json format.',
         '   --csv output in csv format.',
         '   --csvComponentPrefix column prefix for components in csv file',
