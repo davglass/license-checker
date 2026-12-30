@@ -1,7 +1,7 @@
 NPM License Checker
 ===================
 
-[![Build Status](https://www.travis-ci.org/davglass/license-checker.svg?branch=master)](https://www.travis-ci.org/davglass/license-checker)
+## This package has been deprecated. Please switch to @lizenz/checker."
 
 *As of v17.0.0 the `failOn` and `onlyAllow` arguments take semicolons as delimeters instead of commas. Some license names contain
 commas and it messed with the parsing*
